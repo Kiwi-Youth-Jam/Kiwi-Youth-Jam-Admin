@@ -4,7 +4,7 @@
 	import DropdownMenuItem from '#lib/components/DropdownMenuItem.svelte';
 	import DropdownMenuMobile from '#lib/components/DropdownMenuMobile.svelte';
 
-	import { LISTMONK_URL } from '$app/env/public';
+	import { LISTMONK_URL, DOCUSEAL_URL } from '$app/env/public';
 
 	let { children } = $props();
 
@@ -49,6 +49,7 @@
 		]}),
 
 		new NavbarLink({text: 'Newsletter', href: LISTMONK_URL}),
+		new NavbarLink({text: 'Docuseal', href: DOCUSEAL_URL}),
 		new NavbarLink({text: 'Manage Admins', href: '/admins'}),
 		new NavbarLink({text: 'Sign out', href: '/api/signout'}),
 	];

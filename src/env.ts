@@ -5,6 +5,7 @@ export const variables = defineEnvVars({
     GOOGLE_DRIVE_LINK: { public: true },
     SALT_ROUNDS: { public: true },
     LISTMONK_URL: { public: true },
+    DOCUSEAL_URL: { public: true },
     MYSQL_HOST: {},
     MYSQL_USER: {},
     MYSQL_PASSWORD: {},
