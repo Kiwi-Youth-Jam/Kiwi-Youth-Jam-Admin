@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 import { sessionManager, Session } from '#lib/server/sessionManager.js';
 
 import { RESEND_KEY, RESEND_ADDRESS } from '$app/env/private';
-import { HOST } from '$app/env/public';
+import { ROOT_URL } from '$app/env/public';
 
 const resend = new Resend(RESEND_KEY);
 
@@ -23,7 +23,7 @@ export async function POST({ request, cookies }) {
             html: `
 <h1>Welcome to Kiwi Youth Jam ${String(firstname)} ${String(lastname)}</h1>
 
-<a href="${HOST}/join?invite=${session.token}"><b>Click this link to access your one time login link</b></a>`,
+<a href="${ROOT_URL}/join?invite=${session.token}"><b>Click this link to access your one time login link</b></a>`,
         });
 
         await sessionManager.addSession(session);

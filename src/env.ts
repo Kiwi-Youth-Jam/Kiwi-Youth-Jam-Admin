@@ -15,5 +15,5 @@ export const variables = defineEnvVars({
     ADMIN_PASSWORD: {},
     RESEND_KEY: {},
     RESEND_ADDRESS: {},
-    HOST: { public: true }
+    ROOT_URL: { public: true }
 });
