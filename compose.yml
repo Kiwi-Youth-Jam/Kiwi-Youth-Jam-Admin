@@ -1,0 +1,23 @@
+services:
+  kiwiyouthjam:
+    image: kiwiyouthjam:admin
+    container_name: kiwiyouthjam-admin
+    restart: always
+    ports:
+      - "88:3000"
+    environment:
+      CDN_URL:
+      GOOGLE_DRIVE_LINK:
+      SALT_ROUNDS:
+      LISTMONK_URL:
+      DOCUSEAL_URL:
+      MYSQL_HOST:
+      MYSQL_USER:
+      MYSQL_PASSWORD:
+      MYSQL_DB:
+      MYSQL_PORT:
+      ADMIN_EMAIL:
+      ADMIN_PASSWORD:
+      RESEND_KEY:
+      RESEND_ADDRESS:
+      HOST:
