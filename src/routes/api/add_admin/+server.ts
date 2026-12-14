@@ -19,7 +19,7 @@ export async function POST({ request, cookies }) {
         await resend.emails.send({
             from: RESEND_ADDRESS,
             to: [String(email)],
-            subject: `Welcome to Kiwi Youth Jam ${String(firstname)}`,
+            subject: `Welcome to Kiwi Youth Jam ${String(firstname)} ${String(lastname)}`,
             html: `
 <h1>Welcome to Kiwi Youth Jam ${String(firstname)} ${String(lastname)}</h1>
 

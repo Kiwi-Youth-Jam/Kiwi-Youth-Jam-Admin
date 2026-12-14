@@ -13,5 +13,5 @@ export const load: PageServerLoad = async ({ url }) => {
     if (!session)
         error(418, 'Invalid invite');
 
-    return { email: session.user_id, firstname: session.firstname, lastname: session.lastname, token: invite };
+    return { email: session.user_id, firstname: session.firstname, lastname: session.lastname, invite: invite };
 };
