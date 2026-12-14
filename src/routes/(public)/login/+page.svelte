@@ -8,6 +8,6 @@
     <form class="flex flex-col gap-4" action="/api/login" method="POST">
         <TextField text="Email" id="email" />
         <TextField type='password' text="Password" id="password" />
-        <input type="submit">
+        <input type="submit" value="Login">
     </form>
 </section>

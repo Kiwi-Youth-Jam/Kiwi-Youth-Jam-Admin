@@ -8,8 +8,10 @@ export class Session {
     user_id: string;
     token: string;
     expires: number;
+    firstname: string | null;
+    lastname: string | null;
 
-    constructor(user_id: string, expires: number) {
+    constructor(user_id: string, expires: number, firstname: string | null = null, lastname: string | null = null) {
         /*
         * Session constructor.
         * This acts to set the values for the session class.
@@ -21,6 +23,8 @@ export class Session {
         this.user_id = user_id;
         this.token = randStr(64);
         this.expires = Date.now() + expires;
+        this.firstname = firstname;
+        this.lastname = lastname;
     }
 }
 

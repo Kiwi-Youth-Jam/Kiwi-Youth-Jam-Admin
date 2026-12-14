@@ -3,7 +3,7 @@ import type { Handle, ServerInit } from '@sveltejs/kit/hooks';
 import { sessionManager } from '#lib/server/sessionManager.ts';
 import { db } from '#lib/server/database/database.ts';
 
-const PUBLIC_ROUTES = new Set(['/login', '/api/login']);
+const PUBLIC_ROUTES = new Set(['/login', '/api/login', '/join', '/api/join']);
 
 export const init: ServerInit = async () => {
 	await db.connect();

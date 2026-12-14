@@ -12,5 +12,8 @@ export const variables = defineEnvVars({
     MYSQL_DB: {},
     MYSQL_PORT: {},
     ADMIN_EMAIL: {},
-    ADMIN_PASSWORD: {}
+    ADMIN_PASSWORD: {},
+    RESEND_KEY: {},
+    RESEND_ADDRESS: {},
+    HOST: { public: true }
 });

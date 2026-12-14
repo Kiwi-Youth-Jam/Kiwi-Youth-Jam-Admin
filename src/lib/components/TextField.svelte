@@ -1,9 +1,9 @@
 <script lang="ts">
-    const { type='text', text, id } = $props();
+    const { type='text', text, id, readonly = false, value = "" } = $props();
 </script>
 
 <div class="text-field">
-    <input type={type} id={id} name={id} placeholder=" " required>
+    <input type={type} id={id} name={id} placeholder=" " required readonly={readonly} value={value} >
 
     <label for={id}>{text}</label>
 

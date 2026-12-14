@@ -24,6 +24,12 @@ class DatabaseManager {
         return rows[0];
     }
 
+    async getUsers() {
+        const [rows] = await connection.query<RowDataPacket[]>("SELECT user_id, firstname, lastname, email FROM users");
+
+        return rows;
+    }
+
     async addUser(firstname: string, lastname: string, email: string, password: string) {
         const [rows] = await connection.query<RowDataPacket[]>('SELECT email FROM users WHERE email=?', [email]);
 

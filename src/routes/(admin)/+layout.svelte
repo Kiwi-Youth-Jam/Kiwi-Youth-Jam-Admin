@@ -1,10 +1,9 @@
 <script lang="ts">
-	import favicon from '#lib/assets/favicon.svg';
 	import DropdownMenu from '#lib/components/DropdownMenu.svelte';
 	import DropdownMenuItem from '#lib/components/DropdownMenuItem.svelte';
 	import DropdownMenuMobile from '#lib/components/DropdownMenuMobile.svelte';
 
-	import { LISTMONK_URL, DOCUSEAL_URL } from '$app/env/public';
+	import { LISTMONK_URL, DOCUSEAL_URL, CDN_URL } from '$app/env/public';
 
 	let { children } = $props();
 
@@ -44,10 +43,15 @@
 		new NavbarDropdown({text: 'Website Content', navbarChildren: [
 			new NavbarLink({text: 'About page', href: '/about'}),
 			new NavbarLink({text: 'Contact page', href: '/contact'}),
+			new NavbarLink({text: 'Privacy Policy page', href: '/privacy'}),
+			new NavbarLink({text: 'Code of Conduct page', href: '/conduct'}),
+			new NavbarLink({text: 'Safe guarding page', href: '/safeguarding'}),
+			new NavbarLink({text: 'AI Policy page', href: '/ai'}),
 			new NavbarLink({text: 'Sponsors page', href: '/sponsors'}),
 			new NavbarLink({text: 'Team page', href: '/team'}),
 		]}),
 
+		new NavbarLink({text: 'CDN', href: CDN_URL}),
 		new NavbarLink({text: 'Newsletter', href: LISTMONK_URL}),
 		new NavbarLink({text: 'Docuseal', href: DOCUSEAL_URL}),
 		new NavbarLink({text: 'Manage Admins', href: '/admins'}),
