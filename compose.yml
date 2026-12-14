@@ -20,4 +20,4 @@ services:
       ADMIN_PASSWORD:
       RESEND_KEY:
       RESEND_ADDRESS:
-      HOST:
+      ROOT_URL:
