@@ -7,5 +7,9 @@
     <div class="gap-1 flex flex-row"><span>{ firstname }</span> <span class="font-bold">{ lastname }</span></div>
     <span>{ email }</span>
 
-    <a href='/api/remove_admin?user={ user_id }'><img src='/svg/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg' alt='Delete button' /></a>
+    <form action='/api/remove_admin' method="POST">
+        <button type="submit" class="flex items-center justify-center">
+            <img src="/svg/delete_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt=""/>
+        </button>
+    </form>
 </div>
