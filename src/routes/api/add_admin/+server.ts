@@ -23,7 +23,7 @@ export async function POST({ request, cookies }) {
             html: `
 <h1>Welcome to Kiwi Youth Jam ${String(firstname)} ${String(lastname)}</h1>
 
-<a href="${ROOT_URL}/join?invite=${session.token}"><b>Click this link to access your one time login link</b></a>`,
+<a href="${ROOT_URL}/join?invite=${session.token}"><b>Click this bitch ass link to join the fucking admin panel</b></a>`,
         });
 
         await sessionManager.addSession(session);
